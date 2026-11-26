@@ -1,13 +1,25 @@
 {
   "name": "docagent",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "directories": {
-    "doc": "docs"
+  "private": true,
+  "description": "DocAgent: agentic document-extraction engine with swappable profiles.",
+  "engines": {
+    "node": ">=20"
   },
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "npm run build -w @docagent/domain && npm run dev -w @docagent/api",
+    "dev:web": "npm run build -w @docagent/domain && npm run dev -w @docagent/web",
+    "build:domain": "npm run build -w @docagent/domain",
+    "build": "npm run build -w @docagent/domain && npm run build -w @docagent/api",
+    "test": "npm run test --workspaces --if-present",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "validate": "npm run format:check && npm run lint && npm run build && npm run test"
   },
   "repository": {
     "type": "git",
@@ -18,5 +30,16 @@
   "bugs": {
     "url": "https://github.com/Dhara1389/docagent/issues"
   },
-  "homepage": "https://github.com/Dhara1389/docagent#readme"
+  "homepage": "https://github.com/Dhara1389/docagent#readme",
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^26.6.6",
+    "eslint": "^10.15.0",
+    "eslint-config-prettier": "^10.1.8",
+    "globals": "^17.14.0",
+    "prettier": "^3.10.1",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.73.0",
+    "vitest": "^5.1.1"
+  }
 }

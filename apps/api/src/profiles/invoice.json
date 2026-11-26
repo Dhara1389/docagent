@@ -1,0 +1,96 @@
+{
+  "id": "invoice",
+  "label": "Invoice",
+  "description": "Commercial invoice with vendor, dates, currency, line items, and totals.",
+  "fields": [
+    {
+      "key": "vendor",
+      "label": "Vendor",
+      "type": "string",
+      "required": true,
+      "description": "Legal name of the supplier or seller issuing the invoice."
+    },
+    {
+      "key": "invoice_number",
+      "label": "Invoice Number",
+      "type": "string",
+      "required": true,
+      "description": "Unique invoice identifier or reference number."
+    },
+    {
+      "key": "invoice_date",
+      "label": "Invoice Date",
+      "type": "date",
+      "required": true,
+      "description": "Issue date of the invoice in ISO YYYY-MM-DD format."
+    },
+    {
+      "key": "due_date",
+      "label": "Due Date",
+      "type": "date",
+      "required": false,
+      "description": "Payment due date in ISO YYYY-MM-DD format."
+    },
+    {
+      "key": "currency",
+      "label": "Currency",
+      "type": "string",
+      "required": true,
+      "description": "Three-letter ISO 4217 currency code (e.g. USD, EUR, GBP)."
+    },
+    {
+      "key": "line_items",
+      "label": "Line Items",
+      "type": "array",
+      "description": "Itemized products or services billed on the invoice.",
+      "itemFields": [
+        {
+          "key": "description",
+          "label": "Description",
+          "type": "string",
+          "description": "Description of the billed item or service."
+        },
+        {
+          "key": "quantity",
+          "label": "Quantity",
+          "type": "number",
+          "description": "Number of units billed."
+        },
+        {
+          "key": "unit_price",
+          "label": "Unit Price",
+          "type": "number",
+          "description": "Price per unit before tax."
+        },
+        {
+          "key": "amount",
+          "label": "Amount",
+          "type": "number",
+          "description": "Line total (quantity multiplied by unit price)."
+        }
+      ],
+      "itemRules": ["quantity * unit_price == amount"]
+    },
+    {
+      "key": "subtotal",
+      "label": "Subtotal",
+      "type": "number",
+      "description": "Sum of line item amounts before tax."
+    },
+    {
+      "key": "tax",
+      "label": "Tax",
+      "type": "number",
+      "description": "Total VAT, GST, or sales tax amount."
+    },
+    {
+      "key": "total",
+      "label": "Total",
+      "type": "number",
+      "required": true,
+      "description": "Final invoice total payable including tax."
+    }
+  ],
+  "rules": ["sum(line_items.amount) == subtotal", "subtotal + tax == total"],
+  "hints": "Amounts may use comma decimals (e.g. 1.234,56). Detect VAT, GST, or sales tax labels for tax. Dates may be written in many formats; return ISO YYYY-MM-DD."
+}

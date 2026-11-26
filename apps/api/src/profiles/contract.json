@@ -1,0 +1,83 @@
+{
+  "id": "contract",
+  "label": "Contract",
+  "description": "Legal agreement or service contract with parties, term dates, and key clauses.",
+  "fields": [
+    {
+      "key": "contract_title",
+      "label": "Contract Title",
+      "type": "string",
+      "description": "Title or heading of the agreement."
+    },
+    {
+      "key": "parties",
+      "label": "Parties",
+      "type": "array",
+      "description": "Organizations or individuals entering into the contract.",
+      "itemFields": [
+        {
+          "key": "name",
+          "label": "Name",
+          "type": "string",
+          "description": "Full legal name of the contracting party."
+        },
+        {
+          "key": "role",
+          "label": "Role",
+          "type": "string",
+          "description": "Party role such as Client, Vendor, Licensor, or Provider."
+        }
+      ]
+    },
+    {
+      "key": "effective_date",
+      "label": "Effective Date",
+      "type": "date",
+      "description": "Date when the contract takes effect in ISO YYYY-MM-DD format."
+    },
+    {
+      "key": "end_date",
+      "label": "End Date",
+      "type": "date",
+      "description": "Expiration or termination date in ISO YYYY-MM-DD format."
+    },
+    {
+      "key": "auto_renewal",
+      "label": "Auto Renewal",
+      "type": "boolean",
+      "description": "Whether the contract renews automatically at the end of the term."
+    },
+    {
+      "key": "notice_period",
+      "label": "Notice Period",
+      "type": "string",
+      "description": "Required advance notice period for cancellation or non-renewal."
+    },
+    {
+      "key": "termination_clause",
+      "label": "Termination Clause",
+      "type": "string",
+      "description": "Summary of conditions allowing termination for convenience or cause."
+    },
+    {
+      "key": "governing_law",
+      "label": "Governing Law",
+      "type": "string",
+      "description": "Jurisdiction or governing law specified by the contract."
+    },
+    {
+      "key": "payment_terms",
+      "label": "Payment Terms",
+      "type": "string",
+      "description": "Payment schedule, net terms, or billing cadence."
+    },
+    {
+      "key": "liability_cap",
+      "label": "Liability Cap",
+      "type": "string",
+      "description": "Maximum financial liability cap stated in the agreement."
+    }
+  ],
+  "rules": ["end_date >= effective_date"],
+  "hints": "Return dates in ISO YYYY-MM-DD format. Preserve exact legal names for parties and summarize clauses concisely."
+}

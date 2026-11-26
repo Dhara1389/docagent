@@ -1,0 +1,9 @@
+node_modules
+dist
+coverage
+package-lock.json
+.log
+.env
+docs/SPEC.md
+apps/evals/samples
+apps/api/evals/samples

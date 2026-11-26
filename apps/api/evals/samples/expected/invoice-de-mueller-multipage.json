@@ -1,0 +1,277 @@
+{
+  "vendor": "Müller Logistik GmbH",
+  "invoice_number": "R-2026-1175",
+  "invoice_date": "2026-10-12",
+  "due_date": "2026-10-26",
+  "currency": "EUR",
+  "line_items": [
+    {
+      "description": "Palettentransport Hamburg-Berlin #01",
+      "quantity": 1,
+      "unit_price": 38.4,
+      "amount": 38.4
+    },
+    {
+      "description": "Lagerung pro Palette (Woche) #02",
+      "quantity": 2,
+      "unit_price": 45.75,
+      "amount": 91.5
+    },
+    {
+      "description": "Verpackungsmaterial #03",
+      "quantity": 3,
+      "unit_price": 53.1,
+      "amount": 159.3
+    },
+    {
+      "description": "Zollabfertigung #04",
+      "quantity": 4,
+      "unit_price": 60.45,
+      "amount": 241.8
+    },
+    {
+      "description": "Expresszuschlag #05",
+      "quantity": 1,
+      "unit_price": 67.8,
+      "amount": 67.8
+    },
+    {
+      "description": "Kuhlkette Zuschlag #06",
+      "quantity": 2,
+      "unit_price": 75.15,
+      "amount": 150.3
+    },
+    {
+      "description": "Handling Eingang #07",
+      "quantity": 3,
+      "unit_price": 82.5,
+      "amount": 247.5
+    },
+    {
+      "description": "Handling Ausgang #08",
+      "quantity": 4,
+      "unit_price": 89.85,
+      "amount": 359.4
+    },
+    {
+      "description": "Etikettierung #09",
+      "quantity": 1,
+      "unit_price": 97.2,
+      "amount": 97.2
+    },
+    {
+      "description": "Retourenabwicklung #10",
+      "quantity": 2,
+      "unit_price": 104.55,
+      "amount": 209.1
+    },
+    {
+      "description": "Palettentransport Hamburg-Berlin #11",
+      "quantity": 3,
+      "unit_price": 111.9,
+      "amount": 335.7
+    },
+    {
+      "description": "Lagerung pro Palette (Woche) #12",
+      "quantity": 4,
+      "unit_price": 119.25,
+      "amount": 477.0
+    },
+    {
+      "description": "Verpackungsmaterial #13",
+      "quantity": 1,
+      "unit_price": 126.6,
+      "amount": 126.6
+    },
+    {
+      "description": "Zollabfertigung #14",
+      "quantity": 2,
+      "unit_price": 133.95,
+      "amount": 267.9
+    },
+    {
+      "description": "Expresszuschlag #15",
+      "quantity": 3,
+      "unit_price": 141.3,
+      "amount": 423.9
+    },
+    {
+      "description": "Kuhlkette Zuschlag #16",
+      "quantity": 4,
+      "unit_price": 148.65,
+      "amount": 594.6
+    },
+    {
+      "description": "Handling Eingang #17",
+      "quantity": 1,
+      "unit_price": 156.0,
+      "amount": 156.0
+    },
+    {
+      "description": "Handling Ausgang #18",
+      "quantity": 2,
+      "unit_price": 163.35,
+      "amount": 326.7
+    },
+    {
+      "description": "Etikettierung #19",
+      "quantity": 3,
+      "unit_price": 170.7,
+      "amount": 512.1
+    },
+    {
+      "description": "Retourenabwicklung #20",
+      "quantity": 4,
+      "unit_price": 178.05,
+      "amount": 712.2
+    },
+    {
+      "description": "Palettentransport Hamburg-Berlin #21",
+      "quantity": 1,
+      "unit_price": 185.4,
+      "amount": 185.4
+    },
+    {
+      "description": "Lagerung pro Palette (Woche) #22",
+      "quantity": 2,
+      "unit_price": 192.75,
+      "amount": 385.5
+    },
+    {
+      "description": "Verpackungsmaterial #23",
+      "quantity": 3,
+      "unit_price": 200.1,
+      "amount": 600.3
+    },
+    {
+      "description": "Zollabfertigung #24",
+      "quantity": 4,
+      "unit_price": 207.45,
+      "amount": 829.8
+    },
+    {
+      "description": "Expresszuschlag #25",
+      "quantity": 1,
+      "unit_price": 214.8,
+      "amount": 214.8
+    },
+    {
+      "description": "Kuhlkette Zuschlag #26",
+      "quantity": 2,
+      "unit_price": 222.15,
+      "amount": 444.3
+    },
+    {
+      "description": "Handling Eingang #27",
+      "quantity": 3,
+      "unit_price": 229.5,
+      "amount": 688.5
+    },
+    {
+      "description": "Handling Ausgang #28",
+      "quantity": 4,
+      "unit_price": 236.85,
+      "amount": 947.4
+    },
+    {
+      "description": "Etikettierung #29",
+      "quantity": 1,
+      "unit_price": 244.2,
+      "amount": 244.2
+    },
+    {
+      "description": "Retourenabwicklung #30",
+      "quantity": 2,
+      "unit_price": 251.55,
+      "amount": 503.1
+    },
+    {
+      "description": "Palettentransport Hamburg-Berlin #31",
+      "quantity": 3,
+      "unit_price": 258.9,
+      "amount": 776.7
+    },
+    {
+      "description": "Lagerung pro Palette (Woche) #32",
+      "quantity": 4,
+      "unit_price": 266.25,
+      "amount": 1065.0
+    },
+    {
+      "description": "Verpackungsmaterial #33",
+      "quantity": 1,
+      "unit_price": 273.6,
+      "amount": 273.6
+    },
+    {
+      "description": "Zollabfertigung #34",
+      "quantity": 2,
+      "unit_price": 280.95,
+      "amount": 561.9
+    },
+    {
+      "description": "Expresszuschlag #35",
+      "quantity": 3,
+      "unit_price": 288.3,
+      "amount": 864.9
+    },
+    {
+      "description": "Kuhlkette Zuschlag #36",
+      "quantity": 4,
+      "unit_price": 295.65,
+      "amount": 1182.6
+    },
+    {
+      "description": "Handling Eingang #37",
+      "quantity": 1,
+      "unit_price": 303.0,
+      "amount": 303.0
+    },
+    {
+      "description": "Handling Ausgang #38",
+      "quantity": 2,
+      "unit_price": 310.35,
+      "amount": 620.7
+    },
+    {
+      "description": "Etikettierung #39",
+      "quantity": 3,
+      "unit_price": 317.7,
+      "amount": 953.1
+    },
+    {
+      "description": "Retourenabwicklung #40",
+      "quantity": 4,
+      "unit_price": 325.05,
+      "amount": 1300.2
+    },
+    {
+      "description": "Palettentransport Hamburg-Berlin #41",
+      "quantity": 1,
+      "unit_price": 332.4,
+      "amount": 332.4
+    },
+    {
+      "description": "Lagerung pro Palette (Woche) #42",
+      "quantity": 2,
+      "unit_price": 339.75,
+      "amount": 679.5
+    },
+    {
+      "description": "Verpackungsmaterial #43",
+      "quantity": 3,
+      "unit_price": 347.1,
+      "amount": 1041.3
+    },
+    {
+      "description": "Zollabfertigung #44",
+      "quantity": 4,
+      "unit_price": 354.45,
+      "amount": 1417.8
+    }
+  ],
+  "subtotal": 22011.0,
+  "tax": 4182.09,
+  "total": 26193.09,
+  "notes": "Amounts use European number format (1.234,56). Spans 2 pages."
+}

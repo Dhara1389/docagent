@@ -1,0 +1,92 @@
+{
+  "id": "delivery-note",
+  "label": "Delivery Note",
+  "description": "Shipping or delivery note with tracking details, parties, and delivered items.",
+  "fields": [
+    {
+      "key": "delivery_note_number",
+      "label": "Delivery Note Number",
+      "type": "string",
+      "required": true,
+      "description": "Unique delivery note or packing slip identifier."
+    },
+    {
+      "key": "delivery_date",
+      "label": "Delivery Date",
+      "type": "date",
+      "required": true,
+      "description": "Date of shipment or delivery in ISO YYYY-MM-DD format."
+    },
+    {
+      "key": "shipper",
+      "label": "Shipper",
+      "type": "string",
+      "required": true,
+      "description": "Name of the sender or dispatching organization."
+    },
+    {
+      "key": "consignee",
+      "label": "Consignee",
+      "type": "string",
+      "description": "Name of the receiving customer or recipient."
+    },
+    {
+      "key": "carrier",
+      "label": "Carrier",
+      "type": "string",
+      "description": "Logistics carrier or transport company handling delivery."
+    },
+    {
+      "key": "reference_number",
+      "label": "Reference Number",
+      "type": "string",
+      "description": "Associated purchase order, waybill, or shipment reference."
+    },
+    {
+      "key": "origin",
+      "label": "Origin",
+      "type": "string",
+      "description": "Dispatch location or warehouse address."
+    },
+    {
+      "key": "destination",
+      "label": "Destination",
+      "type": "string",
+      "description": "Delivery destination address or site."
+    },
+    {
+      "key": "items",
+      "label": "Items",
+      "type": "array",
+      "description": "Goods or packages included in the delivery.",
+      "itemFields": [
+        {
+          "key": "description",
+          "label": "Description",
+          "type": "string",
+          "description": "Description of the delivered item."
+        },
+        {
+          "key": "quantity",
+          "label": "Quantity",
+          "type": "number",
+          "description": "Numeric quantity delivered."
+        },
+        {
+          "key": "unit",
+          "label": "Unit",
+          "type": "string",
+          "description": "Unit of measure (e.g. pcs, boxes, pallets, kg)."
+        }
+      ]
+    },
+    {
+      "key": "total_quantity",
+      "label": "Total Quantity",
+      "type": "number",
+      "description": "Total summed quantity across all delivered items."
+    }
+  ],
+  "rules": ["sum(items.quantity) == total_quantity"],
+  "hints": "Return delivery_date in ISO YYYY-MM-DD format. Extract numeric quantities separately from units."
+}

@@ -1,0 +1,30 @@
+{
+  "vendor": "Harlow Print Studio Ltd",
+  "invoice_number": "2026/0087",
+  "invoice_date": "2026-09-30",
+  "due_date": "2026-10-14",
+  "currency": "GBP",
+  "line_items": [
+    {
+      "description": "Business cards (500)",
+      "quantity": 1,
+      "unit_price": 45.0,
+      "amount": 45.0
+    },
+    {
+      "description": "Flyers A5 (1000)",
+      "quantity": 2,
+      "unit_price": 62.5,
+      "amount": 125.0
+    },
+    {
+      "description": "Design work (hours)",
+      "quantity": 3,
+      "unit_price": 40.0,
+      "amount": 120.0
+    }
+  ],
+  "subtotal": 290.0,
+  "tax": 58.0,
+  "total": 348.0
+}
